@@ -1,0 +1,226 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/inter-v20-latin-regular.woff2") format("woff2");
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    color: #281c23;
+    background: #fff;
+    font-family: "Inter", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: #681b40;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #171117;
+    outline-offset: 3px;
+}
+
+.site-header a:focus-visible,
+.site-footer a:focus-visible {
+    outline-color: #fff;
+}
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    padding: 0.5rem 1rem;
+    color: #431229;
+    background: #fff;
+    border: 2px solid #431229;
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+.site-header,
+.site-footer {
+    padding: 1rem 5%;
+    color: #fff;
+    background: #431229;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.site-logo img {
+    display: block;
+    width: auto;
+    height: 3rem;
+    padding: 0.25rem;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.primary-nav ul,
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.primary-nav a,
+.site-footer a {
+    color: #fff;
+}
+
+.primary-nav a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration-thickness: 2px;
+}
+
+main {
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem 0;
+}
+
+.hero-copy,
+.hero-image {
+    flex: 1 1 18rem;
+}
+
+.hero-image {
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    color: #431229;
+    line-height: 1.2;
+}
+
+.eyebrow {
+    color: #681b40;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    color: #fff;
+    background: #681b40;
+    border: 0;
+    border-radius: 3px;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.purchase-note {
+    margin: 0.5rem 0 0;
+    color: #594b53;
+    font-size: 0.9rem;
+}
+
+.media-section {
+    padding: 1rem 0 2rem;
+}
+
+.game-screenshot,
+.media-section video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.media-section figure {
+    margin: 1rem 0;
+}
+
+.media-section figcaption {
+    color: #594b53;
+}
+
+.feature-section {
+    padding: 1rem 0 2rem;
+}
+
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.feature-card {
+    flex: 1 1 12rem;
+    padding: 1rem;
+    background: #f8eef2;
+}
+
+.feature-card p {
+    margin-bottom: 0;
+}
+
+.cookie-notice {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    color: #fff;
+    background: #431229;
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.cookie-notice[hidden] {
+    display: none;
+}
+
+.cookie-notice p {
+    margin: 0;
+}
+
+.cookie-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.cookie-actions button {
+    padding: 0.5rem 0.75rem;
+    color: #431229;
+    background: #fff;
+    border: 1px solid #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.cookie-actions button:focus-visible {
+    outline-color: #fff;
+}

@@ -1,13 +1,94 @@
 <!doctype html>
-<html lang="en" xmlns="http://www.w3.org/1999/html">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Zirpo. Das neue Spiel von EntertainmentSoft GmbH. Weiche den Ästen aus und  sammle Power-ups um deinen Highscore zu verbessern.">
+    <title>Zirpo – Indie-Spiel | EntertainmentSoft GmbH</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Hello first Test</h1>
+    <a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+
+    <header class="site-header">
+        <a class="site-logo" href="index.html">
+            <img src="assets/images/ZirpoLogo.png" alt="Das Logo von Zirpo">
+        </a>
+        <nav class="primary-nav" aria-label="Hauptnavigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Shop</a></li>
+                <li><a href="about.html">Über uns</a></li>
+                <li><a href="license.html">Lizenz</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Das Abenteuerspiel von EntertainmentSoft</p>
+                <h1 id="page-title"> Flieg los und weiche den Bäumen aus. Nutze Power Ups! </h1>
+                <p class="hero-description">
+                    In <strong>Zirpo</strong> steuerst du einen kleinen Vogel durch ein Labyrinth aus Bäumen.
+                    Weiche Ästen aus, sammle Power-ups und schalte
+                    Upgrades frei.
+                </p>
+                <button class="button" type="button">Jetzt kaufen – 1,99&nbsp;€</button>
+            </div>
+            <img class="hero-image" src="assets/images/ZirpoInGame.png" alt="Einblick in Zirpo: Der Vogel fliegt zwischen Ästen hindurch.">
+        </section>
+
+        <section class="media-section" aria-labelledby="media-title">
+            <h2 id="media-title">Einblicke ins Spiel</h2>
+            <img class="game-screenshot" src="assets/images/ZirpoInGame2.png" alt="Zweiter Screenshot aus Zirpo mit dem Vogel und einem Powerup.">
+            <figure>
+                <video controls preload="metadata" aria-label="Gameplay-Animation von Zirpo">
+                    <source src="assets/video/ZirpoAnimation.mp4" type="video/mp4">
+                    Dein Browser unterstützt dieses Video nicht.
+                </video>
+                <figcaption>Kurze Animation aus dem Spiel Zirpo.</figcaption>
+            </figure>
+        </section>
+
+        <section class="feature-section" aria-labelledby="features-title">
+            <p class="eyebrow">Sei geschickt und flink</p>
+            <h2 id="features-title">Dein nächster Flug wartet</h2>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Weiche Ästen aus</h3>
+                    <p>Reagiere schnell und finde deinen Weg durch die verzweigten Ästen.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Sammle Power-ups</h3>
+                    <p>Nutze Extras, um noch weiter zu fliegen und deinen Highscore zu knacken</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Verbessere deinen Highscore</h3>
+                    <p>Spiele offline und knacke deinen persönlichen Bestwert.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-brand">EntertainmentSoft GmbH · Wien</p>
+        <nav aria-label="Rechtliche Informationen">
+            <ul class="footer-links">
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="privacy.html">Datenschutz</a></li>
+                <li><a href="accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="credits.html">Urheberrecht &amp; Medien</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <aside class="cookie-notice" id="cookie-notice" aria-label="Cookie-Hinweis">
+        <p>In dieser Demo werden keine Cookies gesetzt. Diese Auswahl zeigt beispielhaft die Cookie-Einstellungen eines Webshops.</p>
+        <div class="cookie-actions">
+            <button type="button" data-dismiss-cookie-notice>Alle akzeptieren</button>
+            <button type="button" data-dismiss-cookie-notice>Nur notwendige</button>
+        </div>
+    </aside>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
